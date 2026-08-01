@@ -4,7 +4,7 @@
 
 ## 游玩视频
 
-<video src="gameplay.mp4" controls width="100%"></video>
+<video src="https://github.com/fanghongwei1017/maze_demo/raw/main/gameplay.mp4" controls width="100%"></video>
 
 如果视频无法直接播放，请下载仓库中的 `gameplay.mp4` 查看。
 
