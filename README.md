@@ -4,9 +4,9 @@
 
 ## 游玩视频
 
-<video src="https://github.com/fanghongwei1017/maze_demo/raw/main/gameplay.mp4" controls width="100%"></video>
+![游玩演示](https://github.com/fanghongwei1017/maze_demo/raw/main/gameplay-preview.gif)
 
-如果视频无法直接播放，请下载仓库中的 `gameplay.mp4` 查看。
+上方动图可直接在页面播放；完整视频仍保留在仓库中的 `gameplay.mp4`，可下载观看。
 
 ## 游戏简介
 
@@ -113,6 +113,7 @@ MiniMap3D.gd        小地图绘制逻辑
 PLAY.bat            Windows 启动脚本
 run.sh              macOS / Linux 启动脚本
 gameplay.mp4         游玩演示视频
+gameplay-preview.gif 游玩演示动图
 README.md           项目说明
 LICENSE             开源许可
 ```
