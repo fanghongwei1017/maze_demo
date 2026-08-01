@@ -1,0 +1,9 @@
+* text=auto
+
+*.gd text eol=lf
+*.godot text eol=lf
+*.tscn text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
